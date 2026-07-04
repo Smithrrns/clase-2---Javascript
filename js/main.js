@@ -1,6 +1,7 @@
 let stock = 11;
 const producto = "Estuche";
 
+let cantidad = parseInt(prompt("¿Cuántos estuches deseas comprar?"));
 if (stock > 10) {
     console.log("Hay suficiente stock.");
 } else if (stock > 0) {
